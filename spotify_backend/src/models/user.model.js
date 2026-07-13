@@ -23,6 +23,6 @@ const userSchema = new mongoose.Schema({
 })
 
 
-const User = mongooose.model ('user',userSchema);
+const userModel = mongooose.model ('user',userSchema);
 
-module.exports = User;
+module.exports = userModel;
